@@ -1,0 +1,560 @@
+[
+  {
+    "group": "github",
+    "parser": "fragile",
+    "mutation": "github_remove_og_description",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "github",
+    "parser": "resilient",
+    "mutation": "github_remove_og_description",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "github",
+    "parser": "fragile",
+    "mutation": "github_remove_og_url",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "github",
+    "parser": "resilient",
+    "mutation": "github_remove_og_url",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "github",
+    "parser": "fragile",
+    "mutation": "github_rename_stars_counter_id",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "github",
+    "parser": "resilient",
+    "mutation": "github_rename_stars_counter_id",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "github",
+    "parser": "fragile",
+    "mutation": "github_change_stars_counter_tag",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "github",
+    "parser": "resilient",
+    "mutation": "github_change_stars_counter_tag",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "github",
+    "parser": "fragile",
+    "mutation": "github_remove_og_description__then__github_remove_og_url",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "github",
+    "parser": "resilient",
+    "mutation": "github_remove_og_description__then__github_remove_og_url",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "github",
+    "parser": "fragile",
+    "mutation": "github_remove_og_description__then__github_rename_stars_counter_id",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "github",
+    "parser": "resilient",
+    "mutation": "github_remove_og_description__then__github_rename_stars_counter_id",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "github",
+    "parser": "fragile",
+    "mutation": "github_remove_og_description__then__github_change_stars_counter_tag",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "github",
+    "parser": "resilient",
+    "mutation": "github_remove_og_description__then__github_change_stars_counter_tag",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "github",
+    "parser": "fragile",
+    "mutation": "github_remove_og_url__then__github_rename_stars_counter_id",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "github",
+    "parser": "resilient",
+    "mutation": "github_remove_og_url__then__github_rename_stars_counter_id",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "github",
+    "parser": "fragile",
+    "mutation": "github_remove_og_url__then__github_change_stars_counter_tag",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "github",
+    "parser": "resilient",
+    "mutation": "github_remove_og_url__then__github_change_stars_counter_tag",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "github",
+    "parser": "fragile",
+    "mutation": "github_rename_stars_counter_id__then__github_change_stars_counter_tag",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "github",
+    "parser": "resilient",
+    "mutation": "github_rename_stars_counter_id__then__github_change_stars_counter_tag",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_title_heading_extra_class",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_title_heading_extra_class",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_section_heading_extra_class",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_section_heading_extra_class",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_shortdescription_extra_class",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_shortdescription_extra_class",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_wrap_title_span",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_wrap_title_span",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_wrap_section_heading",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_wrap_section_heading",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_title_heading_extra_class__then__wiki_section_heading_extra_class",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_title_heading_extra_class__then__wiki_section_heading_extra_class",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_title_heading_extra_class__then__wiki_shortdescription_extra_class",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_title_heading_extra_class__then__wiki_shortdescription_extra_class",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_title_heading_extra_class__then__wiki_wrap_title_span",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_title_heading_extra_class__then__wiki_wrap_title_span",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_title_heading_extra_class__then__wiki_wrap_section_heading",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_title_heading_extra_class__then__wiki_wrap_section_heading",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_title_heading_extra_class__then__wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_title_heading_extra_class__then__wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_section_heading_extra_class__then__wiki_shortdescription_extra_class",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_section_heading_extra_class__then__wiki_shortdescription_extra_class",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_section_heading_extra_class__then__wiki_wrap_title_span",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_section_heading_extra_class__then__wiki_wrap_title_span",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_section_heading_extra_class__then__wiki_wrap_section_heading",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_section_heading_extra_class__then__wiki_wrap_section_heading",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_section_heading_extra_class__then__wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_section_heading_extra_class__then__wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_shortdescription_extra_class__then__wiki_wrap_title_span",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_shortdescription_extra_class__then__wiki_wrap_title_span",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_shortdescription_extra_class__then__wiki_wrap_section_heading",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_shortdescription_extra_class__then__wiki_wrap_section_heading",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_shortdescription_extra_class__then__wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_shortdescription_extra_class__then__wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_wrap_title_span__then__wiki_wrap_section_heading",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_wrap_title_span__then__wiki_wrap_section_heading",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_wrap_title_span__then__wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_wrap_title_span__then__wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  },
+  {
+    "group": "wikipedia",
+    "parser": "fragile",
+    "mutation": "wiki_wrap_section_heading__then__wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 0,
+    "failedRuns": 3,
+    "successRate": 0
+  },
+  {
+    "group": "wikipedia",
+    "parser": "resilient",
+    "mutation": "wiki_wrap_section_heading__then__wiki_shortdescription_tag_change",
+    "totalRuns": 3,
+    "successRuns": 3,
+    "failedRuns": 0,
+    "successRate": 1
+  }
+]

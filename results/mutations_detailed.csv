@@ -1,0 +1,187 @@
+group,page,parser,mutation,mutationDescription,ok,mismatchCount,mismatchFields
+github,cheeriojs_cheerio,fragile,github_remove_og_description,Removes the Open Graph description meta tag.,false,1,description
+github,cheeriojs_cheerio,resilient,github_remove_og_description,Removes the Open Graph description meta tag.,true,0,
+github,cheeriojs_cheerio,fragile,github_remove_og_url,"Removes the Open Graph URL meta tag, leaving canonical URL intact.",false,4,owner; repository; fullName; canonicalUrl
+github,cheeriojs_cheerio,resilient,github_remove_og_url,"Removes the Open Graph URL meta tag, leaving canonical URL intact.",true,0,
+github,cheeriojs_cheerio,fragile,github_rename_stars_counter_id,Renames the stars counter element id.,false,2,starsDisplay; starsExact
+github,cheeriojs_cheerio,resilient,github_rename_stars_counter_id,Renames the stars counter element id.,true,0,
+github,cheeriojs_cheerio,fragile,github_change_stars_counter_tag,Changes the stars counter element tag from span to strong.,true,0,
+github,cheeriojs_cheerio,resilient,github_change_stars_counter_tag,Changes the stars counter element tag from span to strong.,true,0,
+github,cheeriojs_cheerio,fragile,github_remove_og_description__then__github_remove_og_url,"Removes the Open Graph description meta tag. Then Removes the Open Graph URL meta tag, leaving canonical URL intact.",false,5,owner; repository; fullName; description; canonicalUrl
+github,cheeriojs_cheerio,resilient,github_remove_og_description__then__github_remove_og_url,"Removes the Open Graph description meta tag. Then Removes the Open Graph URL meta tag, leaving canonical URL intact.",true,0,
+github,cheeriojs_cheerio,fragile,github_remove_og_description__then__github_rename_stars_counter_id,Removes the Open Graph description meta tag. Then Renames the stars counter element id.,false,3,description; starsDisplay; starsExact
+github,cheeriojs_cheerio,resilient,github_remove_og_description__then__github_rename_stars_counter_id,Removes the Open Graph description meta tag. Then Renames the stars counter element id.,true,0,
+github,cheeriojs_cheerio,fragile,github_remove_og_description__then__github_change_stars_counter_tag,Removes the Open Graph description meta tag. Then Changes the stars counter element tag from span to strong.,false,1,description
+github,cheeriojs_cheerio,resilient,github_remove_og_description__then__github_change_stars_counter_tag,Removes the Open Graph description meta tag. Then Changes the stars counter element tag from span to strong.,true,0,
+github,cheeriojs_cheerio,fragile,github_remove_og_url__then__github_rename_stars_counter_id,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Renames the stars counter element id.",false,6,owner; repository; fullName; starsDisplay; starsExact; canonicalUrl
+github,cheeriojs_cheerio,resilient,github_remove_og_url__then__github_rename_stars_counter_id,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Renames the stars counter element id.",true,0,
+github,cheeriojs_cheerio,fragile,github_remove_og_url__then__github_change_stars_counter_tag,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Changes the stars counter element tag from span to strong.",false,4,owner; repository; fullName; canonicalUrl
+github,cheeriojs_cheerio,resilient,github_remove_og_url__then__github_change_stars_counter_tag,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Changes the stars counter element tag from span to strong.",true,0,
+github,cheeriojs_cheerio,fragile,github_rename_stars_counter_id__then__github_change_stars_counter_tag,Renames the stars counter element id. Then Changes the stars counter element tag from span to strong.,false,2,starsDisplay; starsExact
+github,cheeriojs_cheerio,resilient,github_rename_stars_counter_id__then__github_change_stars_counter_tag,Renames the stars counter element id. Then Changes the stars counter element tag from span to strong.,true,0,
+github,microsoft_playwright,fragile,github_remove_og_description,Removes the Open Graph description meta tag.,false,1,description
+github,microsoft_playwright,resilient,github_remove_og_description,Removes the Open Graph description meta tag.,true,0,
+github,microsoft_playwright,fragile,github_remove_og_url,"Removes the Open Graph URL meta tag, leaving canonical URL intact.",false,4,owner; repository; fullName; canonicalUrl
+github,microsoft_playwright,resilient,github_remove_og_url,"Removes the Open Graph URL meta tag, leaving canonical URL intact.",true,0,
+github,microsoft_playwright,fragile,github_rename_stars_counter_id,Renames the stars counter element id.,false,2,starsDisplay; starsExact
+github,microsoft_playwright,resilient,github_rename_stars_counter_id,Renames the stars counter element id.,true,0,
+github,microsoft_playwright,fragile,github_change_stars_counter_tag,Changes the stars counter element tag from span to strong.,true,0,
+github,microsoft_playwright,resilient,github_change_stars_counter_tag,Changes the stars counter element tag from span to strong.,true,0,
+github,microsoft_playwright,fragile,github_remove_og_description__then__github_remove_og_url,"Removes the Open Graph description meta tag. Then Removes the Open Graph URL meta tag, leaving canonical URL intact.",false,5,owner; repository; fullName; description; canonicalUrl
+github,microsoft_playwright,resilient,github_remove_og_description__then__github_remove_og_url,"Removes the Open Graph description meta tag. Then Removes the Open Graph URL meta tag, leaving canonical URL intact.",true,0,
+github,microsoft_playwright,fragile,github_remove_og_description__then__github_rename_stars_counter_id,Removes the Open Graph description meta tag. Then Renames the stars counter element id.,false,3,description; starsDisplay; starsExact
+github,microsoft_playwright,resilient,github_remove_og_description__then__github_rename_stars_counter_id,Removes the Open Graph description meta tag. Then Renames the stars counter element id.,true,0,
+github,microsoft_playwright,fragile,github_remove_og_description__then__github_change_stars_counter_tag,Removes the Open Graph description meta tag. Then Changes the stars counter element tag from span to strong.,false,1,description
+github,microsoft_playwright,resilient,github_remove_og_description__then__github_change_stars_counter_tag,Removes the Open Graph description meta tag. Then Changes the stars counter element tag from span to strong.,true,0,
+github,microsoft_playwright,fragile,github_remove_og_url__then__github_rename_stars_counter_id,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Renames the stars counter element id.",false,6,owner; repository; fullName; starsDisplay; starsExact; canonicalUrl
+github,microsoft_playwright,resilient,github_remove_og_url__then__github_rename_stars_counter_id,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Renames the stars counter element id.",true,0,
+github,microsoft_playwright,fragile,github_remove_og_url__then__github_change_stars_counter_tag,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Changes the stars counter element tag from span to strong.",false,4,owner; repository; fullName; canonicalUrl
+github,microsoft_playwright,resilient,github_remove_og_url__then__github_change_stars_counter_tag,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Changes the stars counter element tag from span to strong.",true,0,
+github,microsoft_playwright,fragile,github_rename_stars_counter_id__then__github_change_stars_counter_tag,Renames the stars counter element id. Then Changes the stars counter element tag from span to strong.,false,2,starsDisplay; starsExact
+github,microsoft_playwright,resilient,github_rename_stars_counter_id__then__github_change_stars_counter_tag,Renames the stars counter element id. Then Changes the stars counter element tag from span to strong.,true,0,
+github,nodejs_node,fragile,github_remove_og_description,Removes the Open Graph description meta tag.,false,1,description
+github,nodejs_node,resilient,github_remove_og_description,Removes the Open Graph description meta tag.,true,0,
+github,nodejs_node,fragile,github_remove_og_url,"Removes the Open Graph URL meta tag, leaving canonical URL intact.",false,4,owner; repository; fullName; canonicalUrl
+github,nodejs_node,resilient,github_remove_og_url,"Removes the Open Graph URL meta tag, leaving canonical URL intact.",true,0,
+github,nodejs_node,fragile,github_rename_stars_counter_id,Renames the stars counter element id.,false,2,starsDisplay; starsExact
+github,nodejs_node,resilient,github_rename_stars_counter_id,Renames the stars counter element id.,true,0,
+github,nodejs_node,fragile,github_change_stars_counter_tag,Changes the stars counter element tag from span to strong.,true,0,
+github,nodejs_node,resilient,github_change_stars_counter_tag,Changes the stars counter element tag from span to strong.,true,0,
+github,nodejs_node,fragile,github_remove_og_description__then__github_remove_og_url,"Removes the Open Graph description meta tag. Then Removes the Open Graph URL meta tag, leaving canonical URL intact.",false,5,owner; repository; fullName; description; canonicalUrl
+github,nodejs_node,resilient,github_remove_og_description__then__github_remove_og_url,"Removes the Open Graph description meta tag. Then Removes the Open Graph URL meta tag, leaving canonical URL intact.",true,0,
+github,nodejs_node,fragile,github_remove_og_description__then__github_rename_stars_counter_id,Removes the Open Graph description meta tag. Then Renames the stars counter element id.,false,3,description; starsDisplay; starsExact
+github,nodejs_node,resilient,github_remove_og_description__then__github_rename_stars_counter_id,Removes the Open Graph description meta tag. Then Renames the stars counter element id.,true,0,
+github,nodejs_node,fragile,github_remove_og_description__then__github_change_stars_counter_tag,Removes the Open Graph description meta tag. Then Changes the stars counter element tag from span to strong.,false,1,description
+github,nodejs_node,resilient,github_remove_og_description__then__github_change_stars_counter_tag,Removes the Open Graph description meta tag. Then Changes the stars counter element tag from span to strong.,true,0,
+github,nodejs_node,fragile,github_remove_og_url__then__github_rename_stars_counter_id,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Renames the stars counter element id.",false,6,owner; repository; fullName; starsDisplay; starsExact; canonicalUrl
+github,nodejs_node,resilient,github_remove_og_url__then__github_rename_stars_counter_id,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Renames the stars counter element id.",true,0,
+github,nodejs_node,fragile,github_remove_og_url__then__github_change_stars_counter_tag,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Changes the stars counter element tag from span to strong.",false,4,owner; repository; fullName; canonicalUrl
+github,nodejs_node,resilient,github_remove_og_url__then__github_change_stars_counter_tag,"Removes the Open Graph URL meta tag, leaving canonical URL intact. Then Changes the stars counter element tag from span to strong.",true,0,
+github,nodejs_node,fragile,github_rename_stars_counter_id__then__github_change_stars_counter_tag,Renames the stars counter element id. Then Changes the stars counter element tag from span to strong.,false,2,starsDisplay; starsExact
+github,nodejs_node,resilient,github_rename_stars_counter_id__then__github_change_stars_counter_tag,Renames the stars counter element id. Then Changes the stars counter element tag from span to strong.,true,0,
+wikipedia,html,fragile,wiki_title_heading_extra_class,Adds an extra class to the main H1 heading.,false,1,title
+wikipedia,html,resilient,wiki_title_heading_extra_class,Adds an extra class to the main H1 heading.,true,0,
+wikipedia,html,fragile,wiki_section_heading_extra_class,Adds an extra class to section heading wrappers.,false,1,sectionHeadings
+wikipedia,html,resilient,wiki_section_heading_extra_class,Adds an extra class to section heading wrappers.,true,0,
+wikipedia,html,fragile,wiki_shortdescription_extra_class,Adds an extra class to the short description block.,false,1,shortDescription
+wikipedia,html,resilient,wiki_shortdescription_extra_class,Adds an extra class to the short description block.,true,0,
+wikipedia,html,fragile,wiki_wrap_title_span,Wraps the title span in an additional container.,false,1,title
+wikipedia,html,resilient,wiki_wrap_title_span,Wraps the title span in an additional container.,true,0,
+wikipedia,html,fragile,wiki_wrap_section_heading,Wraps the section heading element in an additional container.,false,1,sectionHeadings
+wikipedia,html,resilient,wiki_wrap_section_heading,Wraps the section heading element in an additional container.,true,0,
+wikipedia,html,fragile,wiki_shortdescription_tag_change,Changes the short description block tag from div to p.,false,1,shortDescription
+wikipedia,html,resilient,wiki_shortdescription_tag_change,Changes the short description block tag from div to p.,true,0,
+wikipedia,html,fragile,wiki_title_heading_extra_class__then__wiki_section_heading_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to section heading wrappers.,false,2,title; sectionHeadings
+wikipedia,html,resilient,wiki_title_heading_extra_class__then__wiki_section_heading_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to section heading wrappers.,true,0,
+wikipedia,html,fragile,wiki_title_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to the short description block.,false,2,title; shortDescription
+wikipedia,html,resilient,wiki_title_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to the short description block.,true,0,
+wikipedia,html,fragile,wiki_title_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to the main H1 heading. Then Wraps the title span in an additional container.,false,1,title
+wikipedia,html,resilient,wiki_title_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to the main H1 heading. Then Wraps the title span in an additional container.,true,0,
+wikipedia,html,fragile,wiki_title_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the main H1 heading. Then Wraps the section heading element in an additional container.,false,2,title; sectionHeadings
+wikipedia,html,resilient,wiki_title_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the main H1 heading. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,html,fragile,wiki_title_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the main H1 heading. Then Changes the short description block tag from div to p.,false,2,title; shortDescription
+wikipedia,html,resilient,wiki_title_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the main H1 heading. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,html,fragile,wiki_section_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to section heading wrappers. Then Adds an extra class to the short description block.,false,2,shortDescription; sectionHeadings
+wikipedia,html,resilient,wiki_section_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to section heading wrappers. Then Adds an extra class to the short description block.,true,0,
+wikipedia,html,fragile,wiki_section_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to section heading wrappers. Then Wraps the title span in an additional container.,false,2,title; sectionHeadings
+wikipedia,html,resilient,wiki_section_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to section heading wrappers. Then Wraps the title span in an additional container.,true,0,
+wikipedia,html,fragile,wiki_section_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to section heading wrappers. Then Wraps the section heading element in an additional container.,false,1,sectionHeadings
+wikipedia,html,resilient,wiki_section_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to section heading wrappers. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,html,fragile,wiki_section_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to section heading wrappers. Then Changes the short description block tag from div to p.,false,2,shortDescription; sectionHeadings
+wikipedia,html,resilient,wiki_section_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to section heading wrappers. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,html,fragile,wiki_shortdescription_extra_class__then__wiki_wrap_title_span,Adds an extra class to the short description block. Then Wraps the title span in an additional container.,false,2,title; shortDescription
+wikipedia,html,resilient,wiki_shortdescription_extra_class__then__wiki_wrap_title_span,Adds an extra class to the short description block. Then Wraps the title span in an additional container.,true,0,
+wikipedia,html,fragile,wiki_shortdescription_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the short description block. Then Wraps the section heading element in an additional container.,false,2,shortDescription; sectionHeadings
+wikipedia,html,resilient,wiki_shortdescription_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the short description block. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,html,fragile,wiki_shortdescription_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the short description block. Then Changes the short description block tag from div to p.,false,1,shortDescription
+wikipedia,html,resilient,wiki_shortdescription_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the short description block. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,html,fragile,wiki_wrap_title_span__then__wiki_wrap_section_heading,Wraps the title span in an additional container. Then Wraps the section heading element in an additional container.,false,2,title; sectionHeadings
+wikipedia,html,resilient,wiki_wrap_title_span__then__wiki_wrap_section_heading,Wraps the title span in an additional container. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,html,fragile,wiki_wrap_title_span__then__wiki_shortdescription_tag_change,Wraps the title span in an additional container. Then Changes the short description block tag from div to p.,false,2,title; shortDescription
+wikipedia,html,resilient,wiki_wrap_title_span__then__wiki_shortdescription_tag_change,Wraps the title span in an additional container. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,html,fragile,wiki_wrap_section_heading__then__wiki_shortdescription_tag_change,Wraps the section heading element in an additional container. Then Changes the short description block tag from div to p.,false,2,shortDescription; sectionHeadings
+wikipedia,html,resilient,wiki_wrap_section_heading__then__wiki_shortdescription_tag_change,Wraps the section heading element in an additional container. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,software_testing,fragile,wiki_title_heading_extra_class,Adds an extra class to the main H1 heading.,false,1,title
+wikipedia,software_testing,resilient,wiki_title_heading_extra_class,Adds an extra class to the main H1 heading.,true,0,
+wikipedia,software_testing,fragile,wiki_section_heading_extra_class,Adds an extra class to section heading wrappers.,false,1,sectionHeadings
+wikipedia,software_testing,resilient,wiki_section_heading_extra_class,Adds an extra class to section heading wrappers.,true,0,
+wikipedia,software_testing,fragile,wiki_shortdescription_extra_class,Adds an extra class to the short description block.,false,1,shortDescription
+wikipedia,software_testing,resilient,wiki_shortdescription_extra_class,Adds an extra class to the short description block.,true,0,
+wikipedia,software_testing,fragile,wiki_wrap_title_span,Wraps the title span in an additional container.,false,1,title
+wikipedia,software_testing,resilient,wiki_wrap_title_span,Wraps the title span in an additional container.,true,0,
+wikipedia,software_testing,fragile,wiki_wrap_section_heading,Wraps the section heading element in an additional container.,false,1,sectionHeadings
+wikipedia,software_testing,resilient,wiki_wrap_section_heading,Wraps the section heading element in an additional container.,true,0,
+wikipedia,software_testing,fragile,wiki_shortdescription_tag_change,Changes the short description block tag from div to p.,false,1,shortDescription
+wikipedia,software_testing,resilient,wiki_shortdescription_tag_change,Changes the short description block tag from div to p.,true,0,
+wikipedia,software_testing,fragile,wiki_title_heading_extra_class__then__wiki_section_heading_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to section heading wrappers.,false,2,title; sectionHeadings
+wikipedia,software_testing,resilient,wiki_title_heading_extra_class__then__wiki_section_heading_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to section heading wrappers.,true,0,
+wikipedia,software_testing,fragile,wiki_title_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to the short description block.,false,2,title; shortDescription
+wikipedia,software_testing,resilient,wiki_title_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to the short description block.,true,0,
+wikipedia,software_testing,fragile,wiki_title_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to the main H1 heading. Then Wraps the title span in an additional container.,false,1,title
+wikipedia,software_testing,resilient,wiki_title_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to the main H1 heading. Then Wraps the title span in an additional container.,true,0,
+wikipedia,software_testing,fragile,wiki_title_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the main H1 heading. Then Wraps the section heading element in an additional container.,false,2,title; sectionHeadings
+wikipedia,software_testing,resilient,wiki_title_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the main H1 heading. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,software_testing,fragile,wiki_title_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the main H1 heading. Then Changes the short description block tag from div to p.,false,2,title; shortDescription
+wikipedia,software_testing,resilient,wiki_title_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the main H1 heading. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,software_testing,fragile,wiki_section_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to section heading wrappers. Then Adds an extra class to the short description block.,false,2,shortDescription; sectionHeadings
+wikipedia,software_testing,resilient,wiki_section_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to section heading wrappers. Then Adds an extra class to the short description block.,true,0,
+wikipedia,software_testing,fragile,wiki_section_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to section heading wrappers. Then Wraps the title span in an additional container.,false,2,title; sectionHeadings
+wikipedia,software_testing,resilient,wiki_section_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to section heading wrappers. Then Wraps the title span in an additional container.,true,0,
+wikipedia,software_testing,fragile,wiki_section_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to section heading wrappers. Then Wraps the section heading element in an additional container.,false,1,sectionHeadings
+wikipedia,software_testing,resilient,wiki_section_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to section heading wrappers. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,software_testing,fragile,wiki_section_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to section heading wrappers. Then Changes the short description block tag from div to p.,false,2,shortDescription; sectionHeadings
+wikipedia,software_testing,resilient,wiki_section_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to section heading wrappers. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,software_testing,fragile,wiki_shortdescription_extra_class__then__wiki_wrap_title_span,Adds an extra class to the short description block. Then Wraps the title span in an additional container.,false,2,title; shortDescription
+wikipedia,software_testing,resilient,wiki_shortdescription_extra_class__then__wiki_wrap_title_span,Adds an extra class to the short description block. Then Wraps the title span in an additional container.,true,0,
+wikipedia,software_testing,fragile,wiki_shortdescription_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the short description block. Then Wraps the section heading element in an additional container.,false,2,shortDescription; sectionHeadings
+wikipedia,software_testing,resilient,wiki_shortdescription_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the short description block. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,software_testing,fragile,wiki_shortdescription_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the short description block. Then Changes the short description block tag from div to p.,false,1,shortDescription
+wikipedia,software_testing,resilient,wiki_shortdescription_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the short description block. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,software_testing,fragile,wiki_wrap_title_span__then__wiki_wrap_section_heading,Wraps the title span in an additional container. Then Wraps the section heading element in an additional container.,false,2,title; sectionHeadings
+wikipedia,software_testing,resilient,wiki_wrap_title_span__then__wiki_wrap_section_heading,Wraps the title span in an additional container. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,software_testing,fragile,wiki_wrap_title_span__then__wiki_shortdescription_tag_change,Wraps the title span in an additional container. Then Changes the short description block tag from div to p.,false,2,title; shortDescription
+wikipedia,software_testing,resilient,wiki_wrap_title_span__then__wiki_shortdescription_tag_change,Wraps the title span in an additional container. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,software_testing,fragile,wiki_wrap_section_heading__then__wiki_shortdescription_tag_change,Wraps the section heading element in an additional container. Then Changes the short description block tag from div to p.,false,2,shortDescription; sectionHeadings
+wikipedia,software_testing,resilient,wiki_wrap_section_heading__then__wiki_shortdescription_tag_change,Wraps the section heading element in an additional container. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,web_scraping,fragile,wiki_title_heading_extra_class,Adds an extra class to the main H1 heading.,false,1,title
+wikipedia,web_scraping,resilient,wiki_title_heading_extra_class,Adds an extra class to the main H1 heading.,true,0,
+wikipedia,web_scraping,fragile,wiki_section_heading_extra_class,Adds an extra class to section heading wrappers.,false,1,sectionHeadings
+wikipedia,web_scraping,resilient,wiki_section_heading_extra_class,Adds an extra class to section heading wrappers.,true,0,
+wikipedia,web_scraping,fragile,wiki_shortdescription_extra_class,Adds an extra class to the short description block.,false,1,shortDescription
+wikipedia,web_scraping,resilient,wiki_shortdescription_extra_class,Adds an extra class to the short description block.,true,0,
+wikipedia,web_scraping,fragile,wiki_wrap_title_span,Wraps the title span in an additional container.,false,1,title
+wikipedia,web_scraping,resilient,wiki_wrap_title_span,Wraps the title span in an additional container.,true,0,
+wikipedia,web_scraping,fragile,wiki_wrap_section_heading,Wraps the section heading element in an additional container.,false,1,sectionHeadings
+wikipedia,web_scraping,resilient,wiki_wrap_section_heading,Wraps the section heading element in an additional container.,true,0,
+wikipedia,web_scraping,fragile,wiki_shortdescription_tag_change,Changes the short description block tag from div to p.,false,1,shortDescription
+wikipedia,web_scraping,resilient,wiki_shortdescription_tag_change,Changes the short description block tag from div to p.,true,0,
+wikipedia,web_scraping,fragile,wiki_title_heading_extra_class__then__wiki_section_heading_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to section heading wrappers.,false,2,title; sectionHeadings
+wikipedia,web_scraping,resilient,wiki_title_heading_extra_class__then__wiki_section_heading_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to section heading wrappers.,true,0,
+wikipedia,web_scraping,fragile,wiki_title_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to the short description block.,false,2,title; shortDescription
+wikipedia,web_scraping,resilient,wiki_title_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to the main H1 heading. Then Adds an extra class to the short description block.,true,0,
+wikipedia,web_scraping,fragile,wiki_title_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to the main H1 heading. Then Wraps the title span in an additional container.,false,1,title
+wikipedia,web_scraping,resilient,wiki_title_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to the main H1 heading. Then Wraps the title span in an additional container.,true,0,
+wikipedia,web_scraping,fragile,wiki_title_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the main H1 heading. Then Wraps the section heading element in an additional container.,false,2,title; sectionHeadings
+wikipedia,web_scraping,resilient,wiki_title_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the main H1 heading. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,web_scraping,fragile,wiki_title_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the main H1 heading. Then Changes the short description block tag from div to p.,false,2,title; shortDescription
+wikipedia,web_scraping,resilient,wiki_title_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the main H1 heading. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,web_scraping,fragile,wiki_section_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to section heading wrappers. Then Adds an extra class to the short description block.,false,2,shortDescription; sectionHeadings
+wikipedia,web_scraping,resilient,wiki_section_heading_extra_class__then__wiki_shortdescription_extra_class,Adds an extra class to section heading wrappers. Then Adds an extra class to the short description block.,true,0,
+wikipedia,web_scraping,fragile,wiki_section_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to section heading wrappers. Then Wraps the title span in an additional container.,false,2,title; sectionHeadings
+wikipedia,web_scraping,resilient,wiki_section_heading_extra_class__then__wiki_wrap_title_span,Adds an extra class to section heading wrappers. Then Wraps the title span in an additional container.,true,0,
+wikipedia,web_scraping,fragile,wiki_section_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to section heading wrappers. Then Wraps the section heading element in an additional container.,false,1,sectionHeadings
+wikipedia,web_scraping,resilient,wiki_section_heading_extra_class__then__wiki_wrap_section_heading,Adds an extra class to section heading wrappers. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,web_scraping,fragile,wiki_section_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to section heading wrappers. Then Changes the short description block tag from div to p.,false,2,shortDescription; sectionHeadings
+wikipedia,web_scraping,resilient,wiki_section_heading_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to section heading wrappers. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,web_scraping,fragile,wiki_shortdescription_extra_class__then__wiki_wrap_title_span,Adds an extra class to the short description block. Then Wraps the title span in an additional container.,false,2,title; shortDescription
+wikipedia,web_scraping,resilient,wiki_shortdescription_extra_class__then__wiki_wrap_title_span,Adds an extra class to the short description block. Then Wraps the title span in an additional container.,true,0,
+wikipedia,web_scraping,fragile,wiki_shortdescription_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the short description block. Then Wraps the section heading element in an additional container.,false,2,shortDescription; sectionHeadings
+wikipedia,web_scraping,resilient,wiki_shortdescription_extra_class__then__wiki_wrap_section_heading,Adds an extra class to the short description block. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,web_scraping,fragile,wiki_shortdescription_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the short description block. Then Changes the short description block tag from div to p.,false,1,shortDescription
+wikipedia,web_scraping,resilient,wiki_shortdescription_extra_class__then__wiki_shortdescription_tag_change,Adds an extra class to the short description block. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,web_scraping,fragile,wiki_wrap_title_span__then__wiki_wrap_section_heading,Wraps the title span in an additional container. Then Wraps the section heading element in an additional container.,false,2,title; sectionHeadings
+wikipedia,web_scraping,resilient,wiki_wrap_title_span__then__wiki_wrap_section_heading,Wraps the title span in an additional container. Then Wraps the section heading element in an additional container.,true,0,
+wikipedia,web_scraping,fragile,wiki_wrap_title_span__then__wiki_shortdescription_tag_change,Wraps the title span in an additional container. Then Changes the short description block tag from div to p.,false,2,title; shortDescription
+wikipedia,web_scraping,resilient,wiki_wrap_title_span__then__wiki_shortdescription_tag_change,Wraps the title span in an additional container. Then Changes the short description block tag from div to p.,true,0,
+wikipedia,web_scraping,fragile,wiki_wrap_section_heading__then__wiki_shortdescription_tag_change,Wraps the section heading element in an additional container. Then Changes the short description block tag from div to p.,false,2,shortDescription; sectionHeadings
+wikipedia,web_scraping,resilient,wiki_wrap_section_heading__then__wiki_shortdescription_tag_change,Wraps the section heading element in an additional container. Then Changes the short description block tag from div to p.,true,0,

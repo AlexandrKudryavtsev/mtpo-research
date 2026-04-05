@@ -1,0 +1,98 @@
+[
+  {
+    "group": "github",
+    "page": "cheeriojs_cheerio",
+    "parser": "fragile",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  },
+  {
+    "group": "github",
+    "page": "cheeriojs_cheerio",
+    "parser": "resilient",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  },
+  {
+    "group": "github",
+    "page": "microsoft_playwright",
+    "parser": "fragile",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  },
+  {
+    "group": "github",
+    "page": "microsoft_playwright",
+    "parser": "resilient",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  },
+  {
+    "group": "github",
+    "page": "nodejs_node",
+    "parser": "fragile",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  },
+  {
+    "group": "github",
+    "page": "nodejs_node",
+    "parser": "resilient",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  },
+  {
+    "group": "wikipedia",
+    "page": "html",
+    "parser": "fragile",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  },
+  {
+    "group": "wikipedia",
+    "page": "html",
+    "parser": "resilient",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  },
+  {
+    "group": "wikipedia",
+    "page": "software_testing",
+    "parser": "fragile",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  },
+  {
+    "group": "wikipedia",
+    "page": "software_testing",
+    "parser": "resilient",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  },
+  {
+    "group": "wikipedia",
+    "page": "web_scraping",
+    "parser": "fragile",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  },
+  {
+    "group": "wikipedia",
+    "page": "web_scraping",
+    "parser": "resilient",
+    "ok": true,
+    "mismatchCount": 0,
+    "mismatches": []
+  }
+]

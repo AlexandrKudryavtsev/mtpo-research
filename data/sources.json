@@ -1,0 +1,38 @@
+[
+  {
+    "group": "wikipedia",
+    "id": "software_testing",
+    "url": "https://en.wikipedia.org/wiki/Software_testing",
+    "description": "Wikipedia article about software testing"
+  },
+  {
+    "group": "wikipedia",
+    "id": "web_scraping",
+    "url": "https://en.wikipedia.org/wiki/Web_scraping",
+    "description": "Wikipedia article about web scraping"
+  },
+  {
+    "group": "wikipedia",
+    "id": "html",
+    "url": "https://en.wikipedia.org/wiki/HTML",
+    "description": "Wikipedia article about HTML"
+  },
+  {
+    "group": "github",
+    "id": "nodejs_node",
+    "url": "https://github.com/nodejs/node",
+    "description": "GitHub repository page for nodejs/node"
+  },
+  {
+    "group": "github",
+    "id": "cheeriojs_cheerio",
+    "url": "https://github.com/cheeriojs/cheerio",
+    "description": "GitHub repository page for cheeriojs/cheerio"
+  },
+  {
+    "group": "github",
+    "id": "microsoft_playwright",
+    "url": "https://github.com/microsoft/playwright",
+    "description": "GitHub repository page for microsoft/playwright"
+  }
+]

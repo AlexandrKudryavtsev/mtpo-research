@@ -1,0 +1,12 @@
+{
+  "name": "mtpo-research",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dataset:fetch": "node scripts/fetch-dataset.mjs",
+    "dataset:expected": "node scripts/generate-expected.mjs",
+    "parsers:check": "node src/runner/check-parsers.mjs",
+    "mutations:run": "node src/runner/run-mutations.mjs",
+    "results:export": "node scripts/export-results.mjs"
+  }
+}

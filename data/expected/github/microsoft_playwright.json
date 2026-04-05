@@ -1,0 +1,14 @@
+{
+  "sourceHtml": "data/html/github/microsoft_playwright.html",
+  "generatedAt": "2026-04-04T14:57:33.378Z",
+  "pageType": "github_repository",
+  "owner": "microsoft",
+  "repository": "playwright",
+  "fullName": "microsoft/playwright",
+  "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. - microsoft/playwright",
+  "starsDisplay": "85.6k",
+  "starsExact": "85,585",
+  "forksDisplay": "5.4k",
+  "forksExact": "5,409",
+  "canonicalUrl": "https://github.com/microsoft/playwright"
+}

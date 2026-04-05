@@ -1,0 +1,44 @@
+{
+  "wikipedia": {
+    "pageType": "wikipedia_article",
+    "requiredFields": [
+      "title",
+      "shortDescription",
+      "firstParagraph",
+      "sectionHeadings",
+      "canonicalUrl"
+    ],
+    "fieldDescriptions": {
+      "title": "Основной заголовок статьи.",
+      "shortDescription": "Краткое описание в начале статьи.",
+      "firstParagraph": "Первый непустой содержательный абзац статьи.",
+      "sectionHeadings": "Список видимых заголовков разделов статьи.",
+      "canonicalUrl": "Канонический URL сохраненной страницы."
+    }
+  },
+  "github": {
+    "pageType": "github_repository",
+    "requiredFields": [
+      "owner",
+      "repository",
+      "fullName",
+      "description",
+      "starsDisplay",
+      "starsExact",
+      "forksDisplay",
+      "forksExact",
+      "canonicalUrl"
+    ],
+    "fieldDescriptions": {
+      "owner": "Владелец репозитория или организация.",
+      "repository": "Название репозитория.",
+      "fullName": "Полное имя репозитория в формате owner/repository.",
+      "description": "Описание репозитория из метаданных страницы.",
+      "starsDisplay": "Компактное отображаемое число звезд на странице.",
+      "starsExact": "Точное число звезд из атрибутов страницы.",
+      "forksDisplay": "Компактное отображаемое число форков на странице.",
+      "forksExact": "Точное число форков из атрибутов страницы.",
+      "canonicalUrl": "Канонический URL сохраненной страницы."
+    }
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "software_testing",
+    "group": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Software_testing",
+    "htmlFile": "data/html/wikipedia/software_testing.html"
+  },
+  {
+    "id": "web_scraping",
+    "group": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Web_scraping",
+    "htmlFile": "data/html/wikipedia/web_scraping.html"
+  },
+  {
+    "id": "html",
+    "group": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/HTML",
+    "htmlFile": "data/html/wikipedia/html.html"
+  },
+  {
+    "id": "nodejs_node",
+    "group": "github",
+    "url": "https://github.com/nodejs/node",
+    "htmlFile": "data/html/github/nodejs_node.html"
+  },
+  {
+    "id": "cheeriojs_cheerio",
+    "group": "github",
+    "url": "https://github.com/cheeriojs/cheerio",
+    "htmlFile": "data/html/github/cheeriojs_cheerio.html"
+  },
+  {
+    "id": "microsoft_playwright",
+    "group": "github",
+    "url": "https://github.com/microsoft/playwright",
+    "htmlFile": "data/html/github/microsoft_playwright.html"
+  }
+]
