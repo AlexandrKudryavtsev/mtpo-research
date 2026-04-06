@@ -1,50 +1,38 @@
 # mtpo-research
 
-Прототип для НИР по оценке устойчивости DOM-парсеров к изменениям структуры веб-страниц с помощью мутационного тестирования.
+Прототип НИР по оценке устойчивости DOM-парсеров к структурным изменениям веб-страниц с помощью мутационного тестирования.
 
-Основной текст прикладной главы:
-- [docs/chapter.md](/Users/alexander/Polytech/mtpo-research/docs/chapter.md)
+Текущая конфигурация проекта:
 
-Полезные документы:
-- `docs/setup.md` — подготовка к эксперименту
-- `docs/pilot.md` — описание пилотного эксперимента
-- `docs/analysis.md` — анализ результатов и таблицы
+1. корпус расширен до 20 локально сохраненных страниц;
+2. покрыты 5 платформ: `Wikipedia`, `GitHub`, `Habr`, `PyPI`, `MDN`;
+3. реализованы 3 стратегии парсинга: `fragile`, `intermediate`, `resilient`;
+4. поддерживаются одиночные и двойные DOM-мутации;
+5. в результаты добавлены метрики частичной деградации по обязательным полям.
+
+Основные документы:
+
+- [docs/chapter.md](/Users/alexander/Polytech/mtpo-research/docs/chapter.md) — прикладная глава
+- [docs/analysis.md](/Users/alexander/Polytech/mtpo-research/docs/analysis.md) — сводный анализ результатов
+- [docs/setup.md](/Users/alexander/Polytech/mtpo-research/docs/setup.md) — подготовка и воспроизведение эксперимента
+- [docs/pilot.md](/Users/alexander/Polytech/mtpo-research/docs/pilot.md) — краткая сводка эксперимента
+- [docs/theses.md](/Users/alexander/Polytech/mtpo-research/docs/theses.md) — обновленный текст тезисов
 
 ## Команды
 
-Загрузить HTML-датасет:
-
 ```bash
 npm run dataset:fetch
-```
-
-Сгенерировать эталонные результаты:
-
-```bash
 npm run dataset:expected
-```
-
-Проверить парсеры на исходных страницах:
-
-```bash
 npm run parsers:check
-```
-
-Запустить мутационный эксперимент:
-
-```bash
 npm run mutations:run
-```
-
-Экспортировать результаты в CSV:
-
-```bash
 npm run results:export
 ```
 
 ## Структура
 
-- `data/` — датасет, схема полей и эталоны
-- `src/` — парсеры, мутации и раннеры
-- `results/` — результаты baseline и мутационных прогонов
-- `docs/` — текстовые материалы для НИР
+- `data/` — источники, локальные HTML, схема полей и expected
+- `src/parsers/` — реализации `fragile`, `intermediate`, `resilient`
+- `src/mutations/` — набор DOM-мутаций по платформам
+- `src/runner/` — baseline и мутационный раннер
+- `results/` — JSON/CSV со сводками и детальными прогонами
+- `docs/` — материалы для пояснительной записки и тезисов

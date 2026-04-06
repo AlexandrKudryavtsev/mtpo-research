@@ -1,0 +1,16 @@
+{
+  "sourceHtml": "data/html/mdn/html.html",
+  "generatedAt": "2026-04-06T02:39:56.321Z",
+  "pageType": "mdn_reference",
+  "title": "HTML: HyperText Markup Language",
+  "summary": "HTML (HyperText Markup Language) is the most basic building block of the Web. It defines the meaning and structure of web content. Other technologies besides HTML are generally used to describe a web page's appearance/presentation (CSS) or functionality/behavior (JavaScript).",
+  "sectionHeadings": [
+    "Beginner's tutorials",
+    "Guides",
+    "How to",
+    "Reference",
+    "Related topics"
+  ],
+  "lastModified": "2025-12-22T01:06:28.000Z",
+  "canonicalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+}

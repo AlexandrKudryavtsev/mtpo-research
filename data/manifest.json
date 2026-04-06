@@ -18,6 +18,12 @@
     "htmlFile": "data/html/wikipedia/html.html"
   },
   {
+    "id": "document_object_model",
+    "group": "wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Document_Object_Model",
+    "htmlFile": "data/html/wikipedia/document_object_model.html"
+  },
+  {
     "id": "nodejs_node",
     "group": "github",
     "url": "https://github.com/nodejs/node",
@@ -34,5 +40,83 @@
     "group": "github",
     "url": "https://github.com/microsoft/playwright",
     "htmlFile": "data/html/github/microsoft_playwright.html"
+  },
+  {
+    "id": "axios_axios",
+    "group": "github",
+    "url": "https://github.com/axios/axios",
+    "htmlFile": "data/html/github/axios_axios.html"
+  },
+  {
+    "id": "frontend_testing",
+    "group": "habr",
+    "url": "https://habr.com/ru/articles/975252/",
+    "htmlFile": "data/html/habr/frontend_testing.html"
+  },
+  {
+    "id": "docdoc_frontend_guide",
+    "group": "habr",
+    "url": "https://habr.com/ru/companies/docdoc/articles/716526/",
+    "htmlFile": "data/html/habr/docdoc_frontend_guide.html"
+  },
+  {
+    "id": "vk_frontend_test_analysis",
+    "group": "habr",
+    "url": "https://habr.com/ru/companies/vk/articles/792398/",
+    "htmlFile": "data/html/habr/vk_frontend_test_analysis.html"
+  },
+  {
+    "id": "web_scraping_habr",
+    "group": "habr",
+    "url": "https://habr.com/ru/articles/488720/",
+    "htmlFile": "data/html/habr/web_scraping_habr.html"
+  },
+  {
+    "id": "requests",
+    "group": "pypi",
+    "url": "https://pypi.org/project/requests/",
+    "htmlFile": "data/html/pypi/requests.html"
+  },
+  {
+    "id": "numpy",
+    "group": "pypi",
+    "url": "https://pypi.org/project/numpy/",
+    "htmlFile": "data/html/pypi/numpy.html"
+  },
+  {
+    "id": "pandas",
+    "group": "pypi",
+    "url": "https://pypi.org/project/pandas/",
+    "htmlFile": "data/html/pypi/pandas.html"
+  },
+  {
+    "id": "flask",
+    "group": "pypi",
+    "url": "https://pypi.org/project/Flask/",
+    "htmlFile": "data/html/pypi/flask.html"
+  },
+  {
+    "id": "html",
+    "group": "mdn",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+    "htmlFile": "data/html/mdn/html.html"
+  },
+  {
+    "id": "css",
+    "group": "mdn",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+    "htmlFile": "data/html/mdn/css.html"
+  },
+  {
+    "id": "javascript",
+    "group": "mdn",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "htmlFile": "data/html/mdn/javascript.html"
+  },
+  {
+    "id": "http",
+    "group": "mdn",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+    "htmlFile": "data/html/mdn/http.html"
   }
 ]

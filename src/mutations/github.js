@@ -1,15 +1,4 @@
-function replaceOnce(html, pattern, replacer) {
-  let changed = false;
-  const result = html.replace(pattern, (...args) => {
-    if (changed) {
-      return args[0];
-    }
-    changed = true;
-    return typeof replacer === "function" ? replacer(...args) : replacer;
-  });
-
-  return { html: result, changed };
-}
+import { replaceOnce } from "./helpers.js";
 
 function removeOgDescriptionMeta(html) {
   return replaceOnce(
@@ -44,33 +33,64 @@ function changeStarsCounterTag(html) {
   );
 }
 
+function removeCanonicalLink(html) {
+  return replaceOnce(
+    html,
+    /\s*<link rel="canonical" href="[^"]+"[^>]*>/i,
+    ""
+  );
+}
+
+function renameForkCounterId(html) {
+  return replaceOnce(
+    html,
+    /id="repo-network-counter"/i,
+    'id="repo-network-total"'
+  );
+}
+
+function renameTwitterDescription(html) {
+  return replaceOnce(
+    html,
+    /<meta name="twitter:description"/i,
+    '<meta name="twitter:summary"'
+  );
+}
+
 export const githubMutations = [
   {
     id: "github_remove_og_description",
     description: "Removes the Open Graph description meta tag.",
-    apply(html) {
-      return removeOgDescriptionMeta(html);
-    }
+    apply: removeOgDescriptionMeta
   },
   {
     id: "github_remove_og_url",
     description: "Removes the Open Graph URL meta tag, leaving canonical URL intact.",
-    apply(html) {
-      return removeOgUrlMeta(html);
-    }
+    apply: removeOgUrlMeta
   },
   {
     id: "github_rename_stars_counter_id",
     description: "Renames the stars counter element id.",
-    apply(html) {
-      return renameStarsCounterId(html);
-    }
+    apply: renameStarsCounterId
   },
   {
     id: "github_change_stars_counter_tag",
     description: "Changes the stars counter element tag from span to strong.",
-    apply(html) {
-      return changeStarsCounterTag(html);
-    }
+    apply: changeStarsCounterTag
+  },
+  {
+    id: "github_remove_canonical_link",
+    description: "Removes the canonical link from the repository page.",
+    apply: removeCanonicalLink
+  },
+  {
+    id: "github_rename_forks_counter_id",
+    description: "Renames the forks counter id attribute.",
+    apply: renameForkCounterId
+  },
+  {
+    id: "github_rename_twitter_description_meta",
+    description: "Renames the twitter description meta attribute.",
+    apply: renameTwitterDescription
   }
 ];

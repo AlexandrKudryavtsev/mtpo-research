@@ -45,3 +45,20 @@ export function extractAll(pattern, html) {
     .map((match) => stripTags(match[1]))
     .filter(Boolean);
 }
+
+export function parseJsonLdObjects(html) {
+  return [...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)]
+    .map((match) => match[1].trim())
+    .flatMap((raw) => {
+      try {
+        const value = JSON.parse(decodeHtml(raw));
+        return Array.isArray(value) ? value : [value];
+      } catch {
+        return [];
+      }
+    });
+}
+
+export function findJsonLdByType(html, type) {
+  return parseJsonLdObjects(html).find((item) => item?.["@type"] === type) || null;
+}

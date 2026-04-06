@@ -1,0 +1,14 @@
+{
+  "sourceHtml": "data/html/mdn/http.html",
+  "generatedAt": "2026-04-06T02:39:56.322Z",
+  "pageType": "mdn_reference",
+  "title": "HTTP: Hypertext Transfer Protocol",
+  "summary": "HTTP is an application-layer protocol for transmitting hypermedia documents, such as HTML. It was designed for communication between web browsers and web servers, but it can also be used for other purposes, such as machine-to-machine communication, programmatic access to APIs, and more.",
+  "sectionHeadings": [
+    "Guides",
+    "Tools & resources",
+    "Reference"
+  ],
+  "lastModified": "2025-12-22T01:06:28.000Z",
+  "canonicalUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+}

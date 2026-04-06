@@ -1,0 +1,14 @@
+{
+  "sourceHtml": "data/html/mdn/javascript.html",
+  "generatedAt": "2026-04-06T02:39:56.322Z",
+  "pageType": "mdn_reference",
+  "title": "JavaScript",
+  "summary": "JavaScript (JS) is a lightweight interpreted (or just-in-time compiled) programming language with first-class functions. While it is most well-known as the scripting language for Web pages, many non-browser environments also use it, such as Node.js, Apache CouchDB and Adobe Acrobat. JavaScript is a prototype-based, garbage-collected, dynamic language, supporting multiple paradigms such as imperative, functional, and object-oriented.",
+  "sectionHeadings": [
+    "Beginner's tutorials",
+    "JavaScript guides",
+    "Reference"
+  ],
+  "lastModified": "2025-10-02T08:33:44.000Z",
+  "canonicalUrl": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+}

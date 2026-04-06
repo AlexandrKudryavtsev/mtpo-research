@@ -1,0 +1,17 @@
+{
+  "sourceHtml": "data/html/mdn/css.html",
+  "generatedAt": "2026-04-06T02:39:56.320Z",
+  "pageType": "mdn_reference",
+  "title": "CSS: Cascading Style Sheets",
+  "summary": "Cascading Style Sheets (CSS) is a stylesheet language used to describe the presentation of a document written in HTML or XML (including XML dialects such as SVG, MathML or XHTML). CSS describes how elements should be rendered on screen, on paper, in speech, or on other media.",
+  "sectionHeadings": [
+    "Beginner's tutorials",
+    "Guides",
+    "How to",
+    "Tools",
+    "Reference",
+    "See also"
+  ],
+  "lastModified": "2025-12-29T16:36:42.000Z",
+  "canonicalUrl": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+}

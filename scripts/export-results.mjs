@@ -43,7 +43,18 @@ async function main() {
     "totalRuns",
     "successRuns",
     "failedRuns",
-    "successRate"
+    "successRate",
+    "averageFieldCoverage",
+    "averageMatchedFields",
+    "averageMismatchCount",
+    "averageMissingFieldCount",
+    "averageDurationMs",
+    "averageHeapDeltaKb",
+    "degradationNoneRuns",
+    "degradationMinorRuns",
+    "degradationModerateRuns",
+    "degradationSevereRuns",
+    "degradationTotalRuns"
   ];
 
   const detailedRows = detailed.map((item) => ({
@@ -53,7 +64,14 @@ async function main() {
     mutation: item.mutation,
     mutationDescription: item.mutationDescription,
     ok: item.ok,
+    requiredFieldCount: item.requiredFieldCount,
+    matchedFieldCount: item.matchedFieldCount,
     mismatchCount: item.mismatchCount,
+    missingFieldCount: item.missingFieldCount,
+    fieldCoverage: item.fieldCoverage,
+    degradationLevel: item.degradationLevel,
+    durationMs: item.durationMs,
+    heapDeltaKb: item.heapDeltaKb,
     mismatchFields: item.mismatches.map((entry) => entry.field).join("; ")
   }));
 
@@ -64,7 +82,14 @@ async function main() {
     "mutation",
     "mutationDescription",
     "ok",
+    "requiredFieldCount",
+    "matchedFieldCount",
     "mismatchCount",
+    "missingFieldCount",
+    "fieldCoverage",
+    "degradationLevel",
+    "durationMs",
+    "heapDeltaKb",
     "mismatchFields"
   ];
 

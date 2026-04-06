@@ -1,0 +1,16 @@
+{
+  "sourceHtml": "data/html/pypi/pandas.html",
+  "generatedAt": "2026-04-06T02:39:56.326Z",
+  "pageType": "pypi_package",
+  "packageName": "pandas",
+  "version": "3.0.2",
+  "summary": "Powerful data structures for data analysis, time series, and statistics",
+  "maintainers": [
+    "jorisvandenbossche",
+    "jreback",
+    "jreback1",
+    "mroeschke"
+  ],
+  "releaseDate": "2026-03-31T06:46:08+0000",
+  "canonicalUrl": "https://pypi.org/project/pandas/"
+}

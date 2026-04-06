@@ -18,6 +18,12 @@
     "description": "Wikipedia article about HTML"
   },
   {
+    "group": "wikipedia",
+    "id": "document_object_model",
+    "url": "https://en.wikipedia.org/wiki/Document_Object_Model",
+    "description": "Wikipedia article about the Document Object Model"
+  },
+  {
     "group": "github",
     "id": "nodejs_node",
     "url": "https://github.com/nodejs/node",
@@ -34,5 +40,83 @@
     "id": "microsoft_playwright",
     "url": "https://github.com/microsoft/playwright",
     "description": "GitHub repository page for microsoft/playwright"
+  },
+  {
+    "group": "github",
+    "id": "axios_axios",
+    "url": "https://github.com/axios/axios",
+    "description": "GitHub repository page for axios/axios"
+  },
+  {
+    "group": "habr",
+    "id": "frontend_testing",
+    "url": "https://habr.com/ru/articles/975252/",
+    "description": "Habr article about frontend testing"
+  },
+  {
+    "group": "habr",
+    "id": "docdoc_frontend_guide",
+    "url": "https://habr.com/ru/companies/docdoc/articles/716526/",
+    "description": "Habr company article about getting started with frontend testing"
+  },
+  {
+    "group": "habr",
+    "id": "vk_frontend_test_analysis",
+    "url": "https://habr.com/ru/companies/vk/articles/792398/",
+    "description": "Habr company article about analyzing frontend tests"
+  },
+  {
+    "group": "habr",
+    "id": "web_scraping_habr",
+    "url": "https://habr.com/ru/articles/488720/",
+    "description": "Habr article about web scraping"
+  },
+  {
+    "group": "pypi",
+    "id": "requests",
+    "url": "https://pypi.org/project/requests/",
+    "description": "PyPI package page for requests"
+  },
+  {
+    "group": "pypi",
+    "id": "numpy",
+    "url": "https://pypi.org/project/numpy/",
+    "description": "PyPI package page for numpy"
+  },
+  {
+    "group": "pypi",
+    "id": "pandas",
+    "url": "https://pypi.org/project/pandas/",
+    "description": "PyPI package page for pandas"
+  },
+  {
+    "group": "pypi",
+    "id": "flask",
+    "url": "https://pypi.org/project/flask/",
+    "description": "PyPI package page for flask"
+  },
+  {
+    "group": "mdn",
+    "id": "html",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+    "description": "MDN page for HTML"
+  },
+  {
+    "group": "mdn",
+    "id": "css",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+    "description": "MDN page for CSS"
+  },
+  {
+    "group": "mdn",
+    "id": "javascript",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "description": "MDN page for JavaScript"
+  },
+  {
+    "group": "mdn",
+    "id": "http",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+    "description": "MDN page for HTTP"
   }
 ]

@@ -1,0 +1,16 @@
+{
+  "sourceHtml": "data/html/habr/vk_frontend_test_analysis.html",
+  "generatedAt": "2026-04-06T02:39:56.318Z",
+  "pageType": "habr_article",
+  "title": "Анализируем виды тестов для Frontend",
+  "summary": "С развитием веба сайты превратились в сложные приложения, которыми ежедневно пользуются десятки и сотни миллионов людей: почта, облачные хранилища, соцсети, маркетплейсы, стриминговые платформы и т....",
+  "author": "Михаил Авдеев",
+  "publishedAt": "2024-02-12T10:55:47+03:00",
+  "hubs": [
+    "c_vk",
+    "h_webdev",
+    "h_web_testing",
+    "f_develop"
+  ],
+  "canonicalUrl": "https://habr.com/ru/companies/vk/articles/792398/"
+}

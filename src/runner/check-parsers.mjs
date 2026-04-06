@@ -40,7 +40,11 @@ async function main() {
     const html = await readFile(htmlPath, "utf8");
 
     for (const [parserName, parser] of Object.entries(parserRegistry[group])) {
+      const heapBefore = process.memoryUsage().heapUsed;
+      const startedAt = process.hrtime.bigint();
       const actual = parser(html);
+      const durationMs = Number(process.hrtime.bigint() - startedAt) / 1e6;
+      const heapDeltaKb = (process.memoryUsage().heapUsed - heapBefore) / 1024;
       const evaluation = evaluate(schema[group].requiredFields, actual, expected);
 
       summary.push({
@@ -48,7 +52,14 @@ async function main() {
         page: path.basename(expectedPath, ".json"),
         parser: parserName,
         ok: evaluation.ok,
+        requiredFieldCount: evaluation.requiredFieldCount,
+        matchedFieldCount: evaluation.matchedFieldCount,
         mismatchCount: evaluation.mismatchCount,
+        missingFieldCount: evaluation.missingFieldCount,
+        fieldCoverage: evaluation.fieldCoverage,
+        degradationLevel: evaluation.degradationLevel,
+        durationMs,
+        heapDeltaKb,
         mismatches: evaluation.mismatches
       });
     }
@@ -59,8 +70,12 @@ async function main() {
   await writeFile(outputPath, JSON.stringify(summary, null, 2) + "\n", "utf8");
 
   for (const item of summary) {
-    const status = item.ok ? "OK" : `FAIL (${item.mismatchCount})`;
-    console.log(`${item.group}/${item.page} :: ${item.parser} :: ${status}`);
+    const status = item.ok
+      ? `OK (${item.matchedFieldCount}/${item.requiredFieldCount})`
+      : `FAIL (${item.matchedFieldCount}/${item.requiredFieldCount})`;
+    console.log(
+      `${item.group}/${item.page} :: ${item.parser} :: ${status} :: ${item.durationMs.toFixed(3)} ms`
+    );
   }
 
   if (summary.some((item) => !item.ok)) {

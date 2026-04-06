@@ -1,0 +1,19 @@
+{
+  "sourceHtml": "data/html/habr/docdoc_frontend_guide.html",
+  "generatedAt": "2026-04-06T02:39:56.315Z",
+  "pageType": "habr_article",
+  "title": "Как начать тестировать frontend: гайд для новичков",
+  "summary": "Хабр, привет. Меня зовут Рамиль Шайбаков, я фронтенд‑разработчик в СберЗдоровье. Последние несколько лет я часто собеседую кандидатов на позицию frontend‑разработчика в нашу компанию и...",
+  "author": "Рамиль Шайбаков",
+  "publishedAt": "2023-02-13T12:18:34+03:00",
+  "hubs": [
+    "c_docdoc",
+    "h_web_testing",
+    "h_javascript",
+    "h_it_testing",
+    "h_telemedicine",
+    "f_develop",
+    "f_popsci"
+  ],
+  "canonicalUrl": "https://habr.com/ru/companies/docdoc/articles/716526/"
+}

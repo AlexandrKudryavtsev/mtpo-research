@@ -83,7 +83,11 @@ async function main() {
       }
 
       for (const [parserName, parser] of Object.entries(parserRegistry[group])) {
+        const heapBefore = process.memoryUsage().heapUsed;
+        const startedAt = process.hrtime.bigint();
         const actual = parser(mutationResult.html);
+        const durationMs = Number(process.hrtime.bigint() - startedAt) / 1e6;
+        const heapDeltaKb = (process.memoryUsage().heapUsed - heapBefore) / 1024;
         const evaluation = evaluate(schema[group].requiredFields, actual, expected);
 
         detailed.push({
@@ -93,7 +97,14 @@ async function main() {
           mutation: mutation.id,
           mutationDescription: mutation.description,
           ok: evaluation.ok,
+          requiredFieldCount: evaluation.requiredFieldCount,
+          matchedFieldCount: evaluation.matchedFieldCount,
           mismatchCount: evaluation.mismatchCount,
+          missingFieldCount: evaluation.missingFieldCount,
+          fieldCoverage: evaluation.fieldCoverage,
+          degradationLevel: evaluation.degradationLevel,
+          durationMs,
+          heapDeltaKb,
           mismatches: evaluation.mismatches
         });
 
@@ -104,7 +115,19 @@ async function main() {
           mutation: mutation.id,
           totalRuns: 0,
           successRuns: 0,
-          failedRuns: 0
+          failedRuns: 0,
+          matchedFieldSum: 0,
+          requiredFieldSum: 0,
+          mismatchCountSum: 0,
+          missingFieldSum: 0,
+          fieldCoverageSum: 0,
+          durationMsSum: 0,
+          heapDeltaKbSum: 0,
+          degradationNoneRuns: 0,
+          degradationMinorRuns: 0,
+          degradationModerateRuns: 0,
+          degradationSevereRuns: 0,
+          degradationTotalRuns: 0
         };
 
         aggregate.totalRuns += 1;
@@ -113,6 +136,16 @@ async function main() {
         } else {
           aggregate.failedRuns += 1;
         }
+        aggregate.matchedFieldSum += evaluation.matchedFieldCount;
+        aggregate.requiredFieldSum += evaluation.requiredFieldCount;
+        aggregate.mismatchCountSum += evaluation.mismatchCount;
+        aggregate.missingFieldSum += evaluation.missingFieldCount;
+        aggregate.fieldCoverageSum += evaluation.fieldCoverage;
+        aggregate.durationMsSum += durationMs;
+        aggregate.heapDeltaKbSum += heapDeltaKb;
+        aggregate[
+          `degradation${evaluation.degradationLevel[0].toUpperCase()}${evaluation.degradationLevel.slice(1)}Runs`
+        ] += 1;
 
         aggregateMap.set(key, aggregate);
       }
@@ -121,7 +154,19 @@ async function main() {
 
   const aggregate = [...aggregateMap.values()].map((item) => ({
     ...item,
-    successRate: item.totalRuns === 0 ? 0 : item.successRuns / item.totalRuns
+    successRate: item.totalRuns === 0 ? 0 : item.successRuns / item.totalRuns,
+    averageFieldCoverage:
+      item.totalRuns === 0 ? 0 : item.fieldCoverageSum / item.totalRuns,
+    averageMatchedFields:
+      item.totalRuns === 0 ? 0 : item.matchedFieldSum / item.totalRuns,
+    averageMismatchCount:
+      item.totalRuns === 0 ? 0 : item.mismatchCountSum / item.totalRuns,
+    averageMissingFieldCount:
+      item.totalRuns === 0 ? 0 : item.missingFieldSum / item.totalRuns,
+    averageDurationMs:
+      item.totalRuns === 0 ? 0 : item.durationMsSum / item.totalRuns,
+    averageHeapDeltaKb:
+      item.totalRuns === 0 ? 0 : item.heapDeltaKbSum / item.totalRuns
   }));
 
   await mkdir(RESULTS_ROOT, { recursive: true });
@@ -138,7 +183,7 @@ async function main() {
 
   for (const item of aggregate) {
     console.log(
-      `${item.group} :: ${item.parser} :: ${item.mutation} :: ${item.successRuns}/${item.totalRuns}`
+      `${item.group} :: ${item.parser} :: ${item.mutation} :: ${item.successRuns}/${item.totalRuns} :: coverage ${item.averageFieldCoverage.toFixed(2)}`
     );
   }
 

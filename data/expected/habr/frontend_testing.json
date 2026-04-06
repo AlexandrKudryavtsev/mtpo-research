@@ -1,0 +1,15 @@
+{
+  "sourceHtml": "data/html/habr/frontend_testing.html",
+  "generatedAt": "2026-04-06T02:39:56.317Z",
+  "pageType": "habr_article",
+  "title": "Тестирование Frontend",
+  "summary": "Frontend-тестирование становится все более важным в условиях растущей сложности веб-приложений и ожиданий пользователей. Современные frontend-приложения характеризуются динамическим контентом, сложной...",
+  "author": "Денис Белугин",
+  "publishedAt": "2025-12-13T14:03:35+03:00",
+  "hubs": [
+    "h_web_testing",
+    "h_webdev",
+    "f_develop"
+  ],
+  "canonicalUrl": "https://habr.com/ru/articles/975252/"
+}

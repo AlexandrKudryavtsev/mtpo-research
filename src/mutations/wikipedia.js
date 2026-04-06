@@ -1,15 +1,4 @@
-function replaceOnce(html, pattern, replacer) {
-  let changed = false;
-  const result = html.replace(pattern, (...args) => {
-    if (changed) {
-      return args[0];
-    }
-    changed = true;
-    return typeof replacer === "function" ? replacer(...args) : replacer;
-  });
-
-  return { html: result, changed };
-}
+import { replaceOnce } from "./helpers.js";
 
 function mutateTitleHeadingClass(html) {
   return replaceOnce(
@@ -62,47 +51,61 @@ function changeShortDescriptionTag(html) {
   );
 }
 
+function removeCanonicalLink(html) {
+  return replaceOnce(
+    html,
+    /\s*<link rel="canonical" href="[^"]+"[^>]*>/i,
+    ""
+  );
+}
+
+function renameHeadlineClass(html) {
+  return replaceOnce(
+    html,
+    /class="mw-page-title-main"/i,
+    'class="mw-page-title-primary"'
+  );
+}
+
 export const wikipediaMutations = [
   {
     id: "wiki_title_heading_extra_class",
     description: "Adds an extra class to the main H1 heading.",
-    apply(html) {
-      return mutateTitleHeadingClass(html);
-    }
+    apply: mutateTitleHeadingClass
   },
   {
     id: "wiki_section_heading_extra_class",
     description: "Adds an extra class to section heading wrappers.",
-    apply(html) {
-      return mutateHeadingBlockClass(html);
-    }
+    apply: mutateHeadingBlockClass
   },
   {
     id: "wiki_shortdescription_extra_class",
     description: "Adds an extra class to the short description block.",
-    apply(html) {
-      return mutateShortDescriptionClass(html);
-    }
+    apply: mutateShortDescriptionClass
   },
   {
     id: "wiki_wrap_title_span",
     description: "Wraps the title span in an additional container.",
-    apply(html) {
-      return wrapTitleSpan(html);
-    }
+    apply: wrapTitleSpan
   },
   {
     id: "wiki_wrap_section_heading",
     description: "Wraps the section heading element in an additional container.",
-    apply(html) {
-      return wrapSectionHeading(html);
-    }
+    apply: wrapSectionHeading
   },
   {
     id: "wiki_shortdescription_tag_change",
     description: "Changes the short description block tag from div to p.",
-    apply(html) {
-      return changeShortDescriptionTag(html);
-    }
+    apply: changeShortDescriptionTag
+  },
+  {
+    id: "wiki_remove_canonical_link",
+    description: "Removes the canonical link tag from the document head.",
+    apply: removeCanonicalLink
+  },
+  {
+    id: "wiki_rename_title_span_class",
+    description: "Renames the title span class used by the main heading.",
+    apply: renameHeadlineClass
   }
 ];

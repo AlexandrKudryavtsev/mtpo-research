@@ -40,5 +40,60 @@
       "forksExact": "Точное число форков из атрибутов страницы.",
       "canonicalUrl": "Канонический URL сохраненной страницы."
     }
+  },
+  "habr": {
+    "pageType": "habr_article",
+    "requiredFields": [
+      "title",
+      "summary",
+      "author",
+      "publishedAt",
+      "hubs",
+      "canonicalUrl"
+    ],
+    "fieldDescriptions": {
+      "title": "Основной заголовок публикации.",
+      "summary": "Краткое описание или лид публикации.",
+      "author": "Автор публикации.",
+      "publishedAt": "Дата и время публикации.",
+      "hubs": "Список тематических хабов или рубрик публикации.",
+      "canonicalUrl": "Канонический URL сохраненной страницы."
+    }
+  },
+  "pypi": {
+    "pageType": "pypi_package",
+    "requiredFields": [
+      "packageName",
+      "version",
+      "summary",
+      "maintainers",
+      "releaseDate",
+      "canonicalUrl"
+    ],
+    "fieldDescriptions": {
+      "packageName": "Название пакета.",
+      "version": "Актуальная версия на странице пакета.",
+      "summary": "Краткое описание пакета.",
+      "maintainers": "Список мейнтейнеров пакета.",
+      "releaseDate": "Дата публикации актуальной версии.",
+      "canonicalUrl": "Канонический URL сохраненной страницы."
+    }
+  },
+  "mdn": {
+    "pageType": "mdn_reference",
+    "requiredFields": [
+      "title",
+      "summary",
+      "sectionHeadings",
+      "lastModified",
+      "canonicalUrl"
+    ],
+    "fieldDescriptions": {
+      "title": "Основной заголовок документации MDN.",
+      "summary": "Краткое описание страницы из метаданных.",
+      "sectionHeadings": "Основные заголовки разделов страницы.",
+      "lastModified": "Дата последнего изменения страницы.",
+      "canonicalUrl": "Канонический URL сохраненной страницы."
+    }
   }
 }
