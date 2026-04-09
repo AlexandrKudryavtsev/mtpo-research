@@ -10,8 +10,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 2.241709,
-    "heapDeltaKb": 2229.4375,
+    "durationMs": 2.160958,
+    "heapDeltaKb": 2292.15625,
     "mismatches": []
   },
   {
@@ -25,8 +25,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 12.1915,
+    "durationMs": 12.149208,
     "heapDeltaKb": 22.515625,
+    "mismatches": []
+  },
+  {
+    "group": "github",
+    "page": "axios_axios",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 9,
+    "matchedFieldCount": 9,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 1.566417,
+    "heapDeltaKb": 29.171875,
     "mismatches": []
   },
   {
@@ -40,8 +55,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.686042,
-    "heapDeltaKb": 27.796875,
+    "durationMs": 1.347709,
+    "heapDeltaKb": 20.65625,
     "mismatches": []
   },
   {
@@ -55,8 +70,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.424292,
-    "heapDeltaKb": 12.4453125,
+    "durationMs": 0.473917,
+    "heapDeltaKb": 12.9765625,
     "mismatches": []
   },
   {
@@ -70,8 +85,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.359292,
-    "heapDeltaKb": 10.5,
+    "durationMs": 0.419708,
+    "heapDeltaKb": 10.171875,
+    "mismatches": []
+  },
+  {
+    "group": "github",
+    "page": "cheeriojs_cheerio",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 9,
+    "matchedFieldCount": 9,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.540583,
+    "heapDeltaKb": 14.390625,
     "mismatches": []
   },
   {
@@ -85,8 +115,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.499084,
-    "heapDeltaKb": 13.734375,
+    "durationMs": 0.454834,
+    "heapDeltaKb": 13.546875,
     "mismatches": []
   },
   {
@@ -100,7 +130,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.385083,
+    "durationMs": 0.382,
     "heapDeltaKb": 10.3828125,
     "mismatches": []
   },
@@ -115,8 +145,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.345667,
+    "durationMs": 0.389083,
     "heapDeltaKb": 10.65625,
+    "mismatches": []
+  },
+  {
+    "group": "github",
+    "page": "microsoft_playwright",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 9,
+    "matchedFieldCount": 9,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.476334,
+    "heapDeltaKb": 12.2421875,
     "mismatches": []
   },
   {
@@ -130,7 +175,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.522417,
+    "durationMs": 0.506875,
     "heapDeltaKb": 14.875,
     "mismatches": []
   },
@@ -145,7 +190,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.649292,
+    "durationMs": 0.63875,
     "heapDeltaKb": 1168.8671875,
     "mismatches": []
   },
@@ -160,8 +205,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.409459,
+    "durationMs": 0.50325,
     "heapDeltaKb": 9.984375,
+    "mismatches": []
+  },
+  {
+    "group": "github",
+    "page": "nodejs_node",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 9,
+    "matchedFieldCount": 9,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.616459,
+    "heapDeltaKb": 11.5703125,
     "mismatches": []
   },
   {
@@ -175,7 +235,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.597875,
+    "durationMs": 0.667125,
     "heapDeltaKb": 12.6640625,
     "mismatches": []
   },
@@ -190,7 +250,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.330708,
+    "durationMs": 0.415334,
     "heapDeltaKb": 31.3671875,
     "mismatches": []
   },
@@ -205,8 +265,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.075541,
-    "heapDeltaKb": 14.75,
+    "durationMs": 0.078709,
+    "heapDeltaKb": 14.765625,
+    "mismatches": []
+  },
+  {
+    "group": "habr",
+    "page": "docdoc_frontend_guide",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 6,
+    "matchedFieldCount": 6,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.145541,
+    "heapDeltaKb": 17.4609375,
     "mismatches": []
   },
   {
@@ -220,8 +295,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.318333,
-    "heapDeltaKb": 24.5625,
+    "durationMs": 0.439917,
+    "heapDeltaKb": 24.109375,
     "mismatches": []
   },
   {
@@ -235,7 +310,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.035292,
+    "durationMs": 0.046792,
     "heapDeltaKb": 11.453125,
     "mismatches": []
   },
@@ -250,7 +325,22 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.026708,
+    "durationMs": 0.028917,
+    "heapDeltaKb": 11.453125,
+    "mismatches": []
+  },
+  {
+    "group": "habr",
+    "page": "frontend_testing",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 6,
+    "matchedFieldCount": 6,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.035917,
     "heapDeltaKb": 11.453125,
     "mismatches": []
   },
@@ -265,7 +355,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.118833,
+    "durationMs": 0.129209,
     "heapDeltaKb": 9.6015625,
     "mismatches": []
   },
@@ -280,7 +370,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.039458,
+    "durationMs": 0.0345,
     "heapDeltaKb": 12.4453125,
     "mismatches": []
   },
@@ -295,7 +385,22 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.02525,
+    "durationMs": 0.02475,
+    "heapDeltaKb": 12.421875,
+    "mismatches": []
+  },
+  {
+    "group": "habr",
+    "page": "vk_frontend_test_analysis",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 6,
+    "matchedFieldCount": 6,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.033084,
     "heapDeltaKb": 12.421875,
     "mismatches": []
   },
@@ -310,7 +415,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.14225,
+    "durationMs": 0.139292,
     "heapDeltaKb": 10.3203125,
     "mismatches": []
   },
@@ -325,7 +430,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.035958,
+    "durationMs": 0.028208,
     "heapDeltaKb": 11.9921875,
     "mismatches": []
   },
@@ -340,7 +445,22 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.022583,
+    "durationMs": 0.01925,
+    "heapDeltaKb": 11.9921875,
+    "mismatches": []
+  },
+  {
+    "group": "habr",
+    "page": "web_scraping_habr",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 6,
+    "matchedFieldCount": 6,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.027916,
     "heapDeltaKb": 11.9921875,
     "mismatches": []
   },
@@ -355,7 +475,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.111417,
+    "durationMs": 0.109458,
     "heapDeltaKb": 9.7734375,
     "mismatches": []
   },
@@ -370,7 +490,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.619375,
+    "durationMs": 0.750583,
     "heapDeltaKb": 34.25,
     "mismatches": []
   },
@@ -385,8 +505,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.457333,
+    "durationMs": 0.567959,
     "heapDeltaKb": 29.4375,
+    "mismatches": []
+  },
+  {
+    "group": "mdn",
+    "page": "css",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 5,
+    "matchedFieldCount": 5,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.379083,
+    "heapDeltaKb": 23.8125,
     "mismatches": []
   },
   {
@@ -400,8 +535,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.407917,
-    "heapDeltaKb": 27.09375,
+    "durationMs": 0.405083,
+    "heapDeltaKb": 27.0703125,
     "mismatches": []
   },
   {
@@ -415,8 +550,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.231584,
-    "heapDeltaKb": 18.9609375,
+    "durationMs": 0.26025,
+    "heapDeltaKb": 19.125,
     "mismatches": []
   },
   {
@@ -430,8 +565,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.192541,
-    "heapDeltaKb": 18.9921875,
+    "durationMs": 0.2075,
+    "heapDeltaKb": 18.9296875,
+    "mismatches": []
+  },
+  {
+    "group": "mdn",
+    "page": "html",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 5,
+    "matchedFieldCount": 5,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.197042,
+    "heapDeltaKb": 18.171875,
     "mismatches": []
   },
   {
@@ -445,8 +595,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.220042,
-    "heapDeltaKb": 20.453125,
+    "durationMs": 0.216667,
+    "heapDeltaKb": 20.3515625,
     "mismatches": []
   },
   {
@@ -460,7 +610,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.23575,
+    "durationMs": 0.227334,
     "heapDeltaKb": 14.9609375,
     "mismatches": []
   },
@@ -475,8 +625,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.201375,
+    "durationMs": 0.204917,
     "heapDeltaKb": 15.4375,
+    "mismatches": []
+  },
+  {
+    "group": "mdn",
+    "page": "http",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 5,
+    "matchedFieldCount": 5,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.208542,
+    "heapDeltaKb": 15.0390625,
     "mismatches": []
   },
   {
@@ -490,7 +655,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.22025,
+    "durationMs": 0.2275,
     "heapDeltaKb": 16.953125,
     "mismatches": []
   },
@@ -505,7 +670,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.201375,
+    "durationMs": 0.217375,
     "heapDeltaKb": 16.015625,
     "mismatches": []
   },
@@ -520,8 +685,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.190625,
+    "durationMs": 0.19475,
     "heapDeltaKb": 16.71875,
+    "mismatches": []
+  },
+  {
+    "group": "mdn",
+    "page": "javascript",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 5,
+    "matchedFieldCount": 5,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.19325,
+    "heapDeltaKb": 16.25,
     "mismatches": []
   },
   {
@@ -535,7 +715,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.206417,
+    "durationMs": 0.207958,
     "heapDeltaKb": 18.234375,
     "mismatches": []
   },
@@ -550,7 +730,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.477792,
+    "durationMs": 0.592375,
     "heapDeltaKb": 22.890625,
     "mismatches": []
   },
@@ -565,8 +745,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.246,
+    "durationMs": 0.277708,
     "heapDeltaKb": 17.1171875,
+    "mismatches": []
+  },
+  {
+    "group": "pypi",
+    "page": "flask",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 6,
+    "matchedFieldCount": 6,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.279958,
+    "heapDeltaKb": 16.6015625,
     "mismatches": []
   },
   {
@@ -580,7 +775,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.269625,
+    "durationMs": 0.264292,
     "heapDeltaKb": 14.3671875,
     "mismatches": []
   },
@@ -595,8 +790,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.67375,
-    "heapDeltaKb": -1358.5625,
+    "durationMs": 0.677417,
+    "heapDeltaKb": -1541.3828125,
     "mismatches": []
   },
   {
@@ -610,8 +805,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.1875,
+    "durationMs": 0.189958,
     "heapDeltaKb": 13.7109375,
+    "mismatches": []
+  },
+  {
+    "group": "pypi",
+    "page": "numpy",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 6,
+    "matchedFieldCount": 6,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.193416,
+    "heapDeltaKb": 13.4375,
     "mismatches": []
   },
   {
@@ -625,7 +835,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.481417,
+    "durationMs": 0.483625,
     "heapDeltaKb": 21.1015625,
     "mismatches": []
   },
@@ -640,7 +850,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.380042,
+    "durationMs": 0.367875,
     "heapDeltaKb": 1086.2265625,
     "mismatches": []
   },
@@ -655,8 +865,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.158584,
+    "durationMs": 0.159875,
     "heapDeltaKb": 19.0546875,
+    "mismatches": []
+  },
+  {
+    "group": "pypi",
+    "page": "pandas",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 6,
+    "matchedFieldCount": 6,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.168166,
+    "heapDeltaKb": 18.78125,
     "mismatches": []
   },
   {
@@ -670,8 +895,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.390875,
-    "heapDeltaKb": 32.5625,
+    "durationMs": 0.403541,
+    "heapDeltaKb": 32.5234375,
     "mismatches": []
   },
   {
@@ -685,7 +910,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.1145,
+    "durationMs": 0.12525,
     "heapDeltaKb": 14.71875,
     "mismatches": []
   },
@@ -700,8 +925,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.076917,
+    "durationMs": 0.084958,
     "heapDeltaKb": 15.9765625,
+    "mismatches": []
+  },
+  {
+    "group": "pypi",
+    "page": "requests",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 6,
+    "matchedFieldCount": 6,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.08425,
+    "heapDeltaKb": 15.6640625,
     "mismatches": []
   },
   {
@@ -715,7 +955,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.176,
+    "durationMs": 0.197208,
     "heapDeltaKb": 26.09375,
     "mismatches": []
   },
@@ -730,8 +970,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.085209,
-    "heapDeltaKb": 298.578125,
+    "durationMs": 1.256208,
+    "heapDeltaKb": 298.5703125,
     "mismatches": []
   },
   {
@@ -745,8 +985,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.08625,
-    "heapDeltaKb": 294.796875,
+    "durationMs": 1.117542,
+    "heapDeltaKb": 295.1484375,
+    "mismatches": []
+  },
+  {
+    "group": "wikipedia",
+    "page": "document_object_model",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 5,
+    "matchedFieldCount": 5,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 1.062042,
+    "heapDeltaKb": 303.7265625,
     "mismatches": []
   },
   {
@@ -760,7 +1015,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.882958,
+    "durationMs": 0.993791,
     "heapDeltaKb": 287.3828125,
     "mismatches": []
   },
@@ -775,8 +1030,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.730209,
-    "heapDeltaKb": 988.8359375,
+    "durationMs": 1.8295,
+    "heapDeltaKb": 988.859375,
     "mismatches": []
   },
   {
@@ -790,13 +1045,28 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 2.013791,
+    "durationMs": 1.962833,
     "heapDeltaKb": 989.609375,
     "mismatches": []
   },
   {
     "group": "wikipedia",
     "page": "html",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 5,
+    "matchedFieldCount": 5,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 1.915584,
+    "heapDeltaKb": -3401.59375,
+    "mismatches": []
+  },
+  {
+    "group": "wikipedia",
+    "page": "html",
     "parser": "resilient",
     "ok": true,
     "requiredFieldCount": 5,
@@ -805,8 +1075,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 2.015792,
-    "heapDeltaKb": -3389.234375,
+    "durationMs": 1.9245,
+    "heapDeltaKb": 992.2421875,
     "mismatches": []
   },
   {
@@ -820,8 +1090,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 2.021583,
-    "heapDeltaKb": 1395.0625,
+    "durationMs": 2.09375,
+    "heapDeltaKb": 1394.703125,
     "mismatches": []
   },
   {
@@ -835,8 +1105,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 2.336166,
-    "heapDeltaKb": 1400.1640625,
+    "durationMs": 2.777625,
+    "heapDeltaKb": -2523.8515625,
+    "mismatches": []
+  },
+  {
+    "group": "wikipedia",
+    "page": "software_testing",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 5,
+    "matchedFieldCount": 5,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 1.956583,
+    "heapDeltaKb": 1395.1484375,
     "mismatches": []
   },
   {
@@ -850,8 +1135,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 2.639417,
-    "heapDeltaKb": -2538.9296875,
+    "durationMs": 2.035375,
+    "heapDeltaKb": 1402.671875,
     "mismatches": []
   },
   {
@@ -865,8 +1150,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.823333,
-    "heapDeltaKb": 520.2265625,
+    "durationMs": 0.792709,
+    "heapDeltaKb": 520.6484375,
     "mismatches": []
   },
   {
@@ -880,8 +1165,23 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.970708,
-    "heapDeltaKb": 518.4140625,
+    "durationMs": 0.831208,
+    "heapDeltaKb": 518.390625,
+    "mismatches": []
+  },
+  {
+    "group": "wikipedia",
+    "page": "web_scraping",
+    "parser": "textAnchor",
+    "ok": true,
+    "requiredFieldCount": 5,
+    "matchedFieldCount": 5,
+    "mismatchCount": 0,
+    "missingFieldCount": 0,
+    "fieldCoverage": 1,
+    "degradationLevel": "none",
+    "durationMs": 0.710667,
+    "heapDeltaKb": 517.6015625,
     "mismatches": []
   },
   {
@@ -895,8 +1195,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.837958,
-    "heapDeltaKb": 520.3515625,
+    "durationMs": 0.786541,
+    "heapDeltaKb": 519.609375,
     "mismatches": []
   }
 ]

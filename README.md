@@ -4,9 +4,9 @@
 
 Текущая конфигурация проекта:
 
-1. корпус расширен до 20 локально сохраненных страниц;
+1. корпус включает 20 локально сохраненных страниц;
 2. покрыты 5 платформ: `Wikipedia`, `GitHub`, `Habr`, `PyPI`, `MDN`;
-3. реализованы 3 стратегии парсинга: `fragile`, `intermediate`, `resilient`;
+3. реализованы 4 стратегии парсинга: `fragile`, `intermediate`, `textAnchor`, `resilient`;
 4. поддерживаются одиночные и двойные DOM-мутации;
 5. в результаты добавлены метрики частичной деградации по обязательным полям.
 
@@ -16,7 +16,7 @@
 - [docs/analysis.md](/Users/alexander/Polytech/mtpo-research/docs/analysis.md) — сводный анализ результатов
 - [docs/setup.md](/Users/alexander/Polytech/mtpo-research/docs/setup.md) — подготовка и воспроизведение эксперимента
 - [docs/pilot.md](/Users/alexander/Polytech/mtpo-research/docs/pilot.md) — краткая сводка эксперимента
-- [docs/theses.md](/Users/alexander/Polytech/mtpo-research/docs/theses.md) — обновленный текст тезисов
+- [docs/theses.md](/Users/alexander/Polytech/mtpo-research/docs/theses.md) — текст тезисов
 
 ## Команды
 
@@ -31,7 +31,7 @@ npm run results:export
 ## Структура
 
 - `data/` — источники, локальные HTML, схема полей и expected
-- `src/parsers/` — реализации `fragile`, `intermediate`, `resilient`
+- `src/parsers/` — реализации `fragile`, `intermediate`, `textAnchor`, `resilient`
 - `src/mutations/` — набор DOM-мутаций по платформам
 - `src/runner/` — baseline и мутационный раннер
 - `results/` — JSON/CSV со сводками и детальными прогонами
