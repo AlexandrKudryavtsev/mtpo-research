@@ -25,6 +25,7 @@ npm run dataset:fetch
 npm run dataset:expected
 npm run parsers:check
 npm run mutations:run
+npm run benchmark:run
 npm run results:export
 ```
 
