@@ -3,5 +3,6 @@
 node_modules/
 npm-debug.log*
 
-docs/НИР_Методы_тестирования_ПО_по_сост_на_02_фев_2026_2.docx
-docs/НИР_Тезисы.docx
+docs/*.docx
+docs/*.drawio
+docs/*.pptx

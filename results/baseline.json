@@ -10,8 +10,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 2.160958,
-    "heapDeltaKb": 2292.15625,
+    "durationMs": 4.007208,
+    "heapDeltaKb": 2295.421875,
     "mismatches": []
   },
   {
@@ -25,7 +25,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 12.149208,
+    "durationMs": 40.563792,
     "heapDeltaKb": 22.515625,
     "mismatches": []
   },
@@ -40,7 +40,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.566417,
+    "durationMs": 1.73125,
     "heapDeltaKb": 29.171875,
     "mismatches": []
   },
@@ -55,7 +55,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.347709,
+    "durationMs": 1.469916,
     "heapDeltaKb": 20.65625,
     "mismatches": []
   },
@@ -70,7 +70,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.473917,
+    "durationMs": 0.470166,
     "heapDeltaKb": 12.9765625,
     "mismatches": []
   },
@@ -85,7 +85,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.419708,
+    "durationMs": 0.367625,
     "heapDeltaKb": 10.171875,
     "mismatches": []
   },
@@ -100,7 +100,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.540583,
+    "durationMs": 0.580708,
     "heapDeltaKb": 14.390625,
     "mismatches": []
   },
@@ -115,7 +115,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.454834,
+    "durationMs": 0.765334,
     "heapDeltaKb": 13.546875,
     "mismatches": []
   },
@@ -130,7 +130,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.382,
+    "durationMs": 0.426833,
     "heapDeltaKb": 10.3828125,
     "mismatches": []
   },
@@ -145,7 +145,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.389083,
+    "durationMs": 0.581083,
     "heapDeltaKb": 10.65625,
     "mismatches": []
   },
@@ -160,7 +160,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.476334,
+    "durationMs": 0.911,
     "heapDeltaKb": 12.2421875,
     "mismatches": []
   },
@@ -175,7 +175,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.506875,
+    "durationMs": 0.647667,
     "heapDeltaKb": 14.875,
     "mismatches": []
   },
@@ -190,7 +190,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.63875,
+    "durationMs": 0.650458,
     "heapDeltaKb": 1168.8671875,
     "mismatches": []
   },
@@ -205,7 +205,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.50325,
+    "durationMs": 0.45925,
     "heapDeltaKb": 9.984375,
     "mismatches": []
   },
@@ -220,7 +220,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.616459,
+    "durationMs": 0.958083,
     "heapDeltaKb": 11.5703125,
     "mismatches": []
   },
@@ -235,7 +235,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.667125,
+    "durationMs": 0.665792,
     "heapDeltaKb": 12.6640625,
     "mismatches": []
   },
@@ -250,7 +250,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.415334,
+    "durationMs": 0.413333,
     "heapDeltaKb": 31.3671875,
     "mismatches": []
   },
@@ -265,8 +265,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.078709,
-    "heapDeltaKb": 14.765625,
+    "durationMs": 0.109083,
+    "heapDeltaKb": 14.75,
     "mismatches": []
   },
   {
@@ -280,7 +280,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.145541,
+    "durationMs": 0.169417,
     "heapDeltaKb": 17.4609375,
     "mismatches": []
   },
@@ -295,7 +295,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.439917,
+    "durationMs": 0.552709,
     "heapDeltaKb": 24.109375,
     "mismatches": []
   },
@@ -310,7 +310,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.046792,
+    "durationMs": 0.04175,
     "heapDeltaKb": 11.453125,
     "mismatches": []
   },
@@ -325,7 +325,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.028917,
+    "durationMs": 0.044083,
     "heapDeltaKb": 11.453125,
     "mismatches": []
   },
@@ -340,7 +340,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.035917,
+    "durationMs": 0.040625,
     "heapDeltaKb": 11.453125,
     "mismatches": []
   },
@@ -355,7 +355,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.129209,
+    "durationMs": 0.131875,
     "heapDeltaKb": 9.6015625,
     "mismatches": []
   },
@@ -370,7 +370,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.0345,
+    "durationMs": 0.053333,
     "heapDeltaKb": 12.4453125,
     "mismatches": []
   },
@@ -385,7 +385,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.02475,
+    "durationMs": 0.033875,
     "heapDeltaKb": 12.421875,
     "mismatches": []
   },
@@ -400,7 +400,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.033084,
+    "durationMs": 0.036791,
     "heapDeltaKb": 12.421875,
     "mismatches": []
   },
@@ -415,7 +415,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.139292,
+    "durationMs": 0.157667,
     "heapDeltaKb": 10.3203125,
     "mismatches": []
   },
@@ -430,7 +430,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.028208,
+    "durationMs": 0.057208,
     "heapDeltaKb": 11.9921875,
     "mismatches": []
   },
@@ -445,7 +445,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.01925,
+    "durationMs": 0.02175,
     "heapDeltaKb": 11.9921875,
     "mismatches": []
   },
@@ -460,7 +460,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.027916,
+    "durationMs": 0.031792,
     "heapDeltaKb": 11.9921875,
     "mismatches": []
   },
@@ -475,7 +475,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.109458,
+    "durationMs": 0.123125,
     "heapDeltaKb": 9.7734375,
     "mismatches": []
   },
@@ -490,7 +490,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.750583,
+    "durationMs": 0.654709,
     "heapDeltaKb": 34.25,
     "mismatches": []
   },
@@ -505,7 +505,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.567959,
+    "durationMs": 0.487416,
     "heapDeltaKb": 29.4375,
     "mismatches": []
   },
@@ -520,8 +520,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.379083,
-    "heapDeltaKb": 23.8125,
+    "durationMs": 0.440708,
+    "heapDeltaKb": 23.8046875,
     "mismatches": []
   },
   {
@@ -535,7 +535,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.405083,
+    "durationMs": 0.443041,
     "heapDeltaKb": 27.0703125,
     "mismatches": []
   },
@@ -550,7 +550,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.26025,
+    "durationMs": 0.270333,
     "heapDeltaKb": 19.125,
     "mismatches": []
   },
@@ -565,7 +565,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.2075,
+    "durationMs": 0.210667,
     "heapDeltaKb": 18.9296875,
     "mismatches": []
   },
@@ -580,7 +580,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.197042,
+    "durationMs": 0.19625,
     "heapDeltaKb": 18.171875,
     "mismatches": []
   },
@@ -595,7 +595,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.216667,
+    "durationMs": 0.222792,
     "heapDeltaKb": 20.3515625,
     "mismatches": []
   },
@@ -610,7 +610,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.227334,
+    "durationMs": 0.245666,
     "heapDeltaKb": 14.9609375,
     "mismatches": []
   },
@@ -625,7 +625,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.204917,
+    "durationMs": 0.24025,
     "heapDeltaKb": 15.4375,
     "mismatches": []
   },
@@ -640,7 +640,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.208542,
+    "durationMs": 0.234875,
     "heapDeltaKb": 15.0390625,
     "mismatches": []
   },
@@ -655,7 +655,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.2275,
+    "durationMs": 0.233875,
     "heapDeltaKb": 16.953125,
     "mismatches": []
   },
@@ -670,7 +670,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.217375,
+    "durationMs": 0.234833,
     "heapDeltaKb": 16.015625,
     "mismatches": []
   },
@@ -685,7 +685,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.19475,
+    "durationMs": 0.204458,
     "heapDeltaKb": 16.71875,
     "mismatches": []
   },
@@ -700,7 +700,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.19325,
+    "durationMs": 0.200334,
     "heapDeltaKb": 16.25,
     "mismatches": []
   },
@@ -715,7 +715,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.207958,
+    "durationMs": 0.219125,
     "heapDeltaKb": 18.234375,
     "mismatches": []
   },
@@ -730,7 +730,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.592375,
+    "durationMs": 0.552542,
     "heapDeltaKb": 22.890625,
     "mismatches": []
   },
@@ -745,7 +745,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.277708,
+    "durationMs": 0.26225,
     "heapDeltaKb": 17.1171875,
     "mismatches": []
   },
@@ -760,7 +760,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.279958,
+    "durationMs": 0.285959,
     "heapDeltaKb": 16.6015625,
     "mismatches": []
   },
@@ -775,7 +775,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.264292,
+    "durationMs": 0.278917,
     "heapDeltaKb": 14.3671875,
     "mismatches": []
   },
@@ -790,8 +790,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.677417,
-    "heapDeltaKb": -1541.3828125,
+    "durationMs": 0.754416,
+    "heapDeltaKb": -1540.4765625,
     "mismatches": []
   },
   {
@@ -805,7 +805,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.189958,
+    "durationMs": 0.188875,
     "heapDeltaKb": 13.7109375,
     "mismatches": []
   },
@@ -820,7 +820,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.193416,
+    "durationMs": 0.189542,
     "heapDeltaKb": 13.4375,
     "mismatches": []
   },
@@ -835,7 +835,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.483625,
+    "durationMs": 0.514375,
     "heapDeltaKb": 21.1015625,
     "mismatches": []
   },
@@ -850,7 +850,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.367875,
+    "durationMs": 0.490208,
     "heapDeltaKb": 1086.2265625,
     "mismatches": []
   },
@@ -865,7 +865,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.159875,
+    "durationMs": 0.205875,
     "heapDeltaKb": 19.0546875,
     "mismatches": []
   },
@@ -880,7 +880,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.168166,
+    "durationMs": 0.180625,
     "heapDeltaKb": 18.78125,
     "mismatches": []
   },
@@ -895,7 +895,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.403541,
+    "durationMs": 0.430417,
     "heapDeltaKb": 32.5234375,
     "mismatches": []
   },
@@ -910,7 +910,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.12525,
+    "durationMs": 0.128791,
     "heapDeltaKb": 14.71875,
     "mismatches": []
   },
@@ -925,7 +925,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.084958,
+    "durationMs": 0.08525,
     "heapDeltaKb": 15.9765625,
     "mismatches": []
   },
@@ -940,7 +940,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.08425,
+    "durationMs": 0.08625,
     "heapDeltaKb": 15.6640625,
     "mismatches": []
   },
@@ -955,7 +955,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.197208,
+    "durationMs": 0.199625,
     "heapDeltaKb": 26.09375,
     "mismatches": []
   },
@@ -970,8 +970,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.256208,
-    "heapDeltaKb": 298.5703125,
+    "durationMs": 1.367417,
+    "heapDeltaKb": 298.5546875,
     "mismatches": []
   },
   {
@@ -985,8 +985,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.117542,
-    "heapDeltaKb": 295.1484375,
+    "durationMs": 1.158,
+    "heapDeltaKb": 294.7734375,
     "mismatches": []
   },
   {
@@ -1000,8 +1000,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.062042,
-    "heapDeltaKb": 303.7265625,
+    "durationMs": 1.100666,
+    "heapDeltaKb": 303.7421875,
     "mismatches": []
   },
   {
@@ -1015,8 +1015,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.993791,
-    "heapDeltaKb": 287.3828125,
+    "durationMs": 0.872458,
+    "heapDeltaKb": 287.3984375,
     "mismatches": []
   },
   {
@@ -1030,8 +1030,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.8295,
-    "heapDeltaKb": 988.859375,
+    "durationMs": 1.866584,
+    "heapDeltaKb": 989.09375,
     "mismatches": []
   },
   {
@@ -1045,8 +1045,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.962833,
-    "heapDeltaKb": 989.609375,
+    "durationMs": 2.16325,
+    "heapDeltaKb": 990.828125,
     "mismatches": []
   },
   {
@@ -1060,8 +1060,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.915584,
-    "heapDeltaKb": -3401.59375,
+    "durationMs": 2.337667,
+    "heapDeltaKb": -3380.7421875,
     "mismatches": []
   },
   {
@@ -1075,8 +1075,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.9245,
-    "heapDeltaKb": 992.2421875,
+    "durationMs": 1.890458,
+    "heapDeltaKb": 993.4375,
     "mismatches": []
   },
   {
@@ -1090,8 +1090,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 2.09375,
-    "heapDeltaKb": 1394.703125,
+    "durationMs": 2.094125,
+    "heapDeltaKb": 1393.921875,
     "mismatches": []
   },
   {
@@ -1105,8 +1105,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 2.777625,
-    "heapDeltaKb": -2523.8515625,
+    "durationMs": 3.218209,
+    "heapDeltaKb": -2468.1328125,
     "mismatches": []
   },
   {
@@ -1120,7 +1120,7 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 1.956583,
+    "durationMs": 1.955792,
     "heapDeltaKb": 1395.1484375,
     "mismatches": []
   },
@@ -1135,8 +1135,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 2.035375,
-    "heapDeltaKb": 1402.671875,
+    "durationMs": 2.153708,
+    "heapDeltaKb": 1402.328125,
     "mismatches": []
   },
   {
@@ -1150,8 +1150,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.792709,
-    "heapDeltaKb": 520.6484375,
+    "durationMs": 0.837583,
+    "heapDeltaKb": 520.625,
     "mismatches": []
   },
   {
@@ -1165,8 +1165,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.831208,
-    "heapDeltaKb": 518.390625,
+    "durationMs": 0.866625,
+    "heapDeltaKb": 518.3984375,
     "mismatches": []
   },
   {
@@ -1180,8 +1180,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.710667,
-    "heapDeltaKb": 517.6015625,
+    "durationMs": 0.739792,
+    "heapDeltaKb": 518.4765625,
     "mismatches": []
   },
   {
@@ -1195,8 +1195,8 @@
     "missingFieldCount": 0,
     "fieldCoverage": 1,
     "degradationLevel": "none",
-    "durationMs": 0.786541,
-    "heapDeltaKb": 519.609375,
+    "durationMs": 0.842666,
+    "heapDeltaKb": 519.6171875,
     "mismatches": []
   }
 ]
